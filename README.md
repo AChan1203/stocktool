@@ -69,7 +69,7 @@
 
 ### 直接使用（Windows）
 
-到 [Releases](../../releases) 下载 `玄机星盘_Windows.zip`，解压后双击 `玄机星盘.exe`（请保持 `_internal` 文件夹与 exe 在同一目录）。
+到 [Releases](https://github.com/AChan1203/stocktool/releases/latest) 下载 `XuanjiXingpan-v1.1.0-Windows-x64.zip`（玄机星盘 Windows 版），解压后双击 `玄机星盘.exe`（请保持 `_internal` 文件夹与 exe 在同一目录）。
 
 ### 从源码运行
 
