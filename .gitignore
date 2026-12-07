@@ -1,0 +1,14 @@
+# build / cache
+build/
+dist/
+__pycache__/
+*.pyc
+*.zip
+
+# local scratch & snapshots
+snaps/
+tmp*/
+_t_*.py
+_probe_*.py
+_patch_*.py
+_tc_block.py
